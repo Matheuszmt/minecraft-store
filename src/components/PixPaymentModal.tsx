@@ -45,7 +45,7 @@ const PixPaymentModal = ({ open, onOpenChange, productName, productPrice }: PixP
 
           {/* QR Code placeholder area */}
           <div className="w-48 h-48 rounded-2xl bg-foreground/5 border border-border flex flex-col items-center justify-center gap-2">
-            <img src="./src/assets/pix.png" alt="Pix" />
+            <QrCode className="w-full h-full object-cover rounded-2xl" />
           </div>
 
           {/* Pix key */}
@@ -80,7 +80,7 @@ const PixPaymentModal = ({ open, onOpenChange, productName, productPrice }: PixP
 
           {/* Discord CTA */}
           <a
-            href="https://discord.gg/arFBzCgASc"
+            href="https://discord.gg/e9p3bggp"
             target="_blank"
             rel="noopener noreferrer"
             className="w-full inline-flex items-center justify-center gap-2 px-6 py-3 rounded-lg bg-gradient-accent text-accent-foreground font-display font-bold uppercase tracking-wider hover:scale-105 transition-transform shadow-glow text-sm"
